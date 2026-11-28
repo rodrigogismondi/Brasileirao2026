@@ -54,7 +54,7 @@
         "name": "Corinthians",
         "logo": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
       },
-      "formation": "4-4-2",
+      "formation": "4-3-3",
       "coach": {
         "name": "Clarence Seedorf"
       },
@@ -81,7 +81,7 @@
           "player": {
             "id": "andreramalho",
             "name": "André Ramalho",
-            "number": null,
+            "number": 5,
             "pos": "Def",
             "grid": null
           }
@@ -117,7 +117,16 @@
           "player": {
             "id": "andre-luiz-santos-dias-0606",
             "name": "André",
-            "number": null,
+            "number": 49,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "rodrigo-garro",
+            "name": "Garro",
+            "number": 8,
             "pos": "Mei",
             "grid": null
           }
@@ -127,25 +136,7 @@
             "id": "kaiocesar-lima",
             "name": "Kaio César",
             "number": 37,
-            "pos": "Mei",
-            "grid": null
-          }
-        },
-        {
-          "player": {
-            "id": "rodrigo-garro",
-            "name": "Garro",
-            "number": null,
-            "pos": "Mei",
-            "grid": null
-          }
-        },
-        {
-          "player": {
-            "id": "bidumat",
-            "name": "Matheus Bidu",
-            "number": 21,
-            "pos": "Mei",
+            "pos": "Ata",
             "grid": null
           }
         },
@@ -154,6 +145,15 @@
             "id": "depay",
             "name": "Memphis Depay",
             "number": 10,
+            "pos": "Ata",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "bidumat",
+            "name": "Matheus Bidu",
+            "number": 21,
             "pos": "Ata",
             "grid": null
           }
@@ -203,7 +203,7 @@
           "player": {
             "id": "kannemann",
             "name": "Kannemann",
-            "number": null,
+            "number": 4,
             "pos": "Def",
             "grid": null
           }
@@ -230,7 +230,7 @@
           "player": {
             "id": "villasanti",
             "name": "Villasanti",
-            "number": null,
+            "number": 20,
             "pos": "Mei",
             "grid": null
           }

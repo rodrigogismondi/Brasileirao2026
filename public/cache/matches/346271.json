@@ -1765,6 +1765,22 @@
         "extra": null
       },
       "team": {
+        "id": 266,
+        "name": "Fluminense"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Rodrigo Castillo"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 63,
+        "extra": null
+      },
+      "team": {
         "id": 283,
         "name": "Cruzeiro"
       },
@@ -2529,6 +2545,22 @@
     },
     {
       "time": {
+        "elapsed": 89,
+        "extra": null
+      },
+      "team": {
+        "id": 266,
+        "name": "Fluminense"
+      },
+      "type": "Card",
+      "detail": "Red Card",
+      "player": {
+        "name": "Samuel Xavier"
+      },
+      "assist": null
+    },
+    {
+      "time": {
         "elapsed": 90,
         "extra": null
       },
@@ -3241,11 +3273,11 @@
         },
         {
           "type": "Yellow Cards",
-          "value": 2
+          "value": 3
         },
         {
           "type": "Red Cards",
-          "value": 0
+          "value": 1
         }
       ]
     },

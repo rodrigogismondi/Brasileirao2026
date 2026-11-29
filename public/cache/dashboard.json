@@ -18375,12 +18375,12 @@
           "city": ""
         },
         "status": {
-          "long": "NS",
-          "short": "NS",
-          "elapsed": null
+          "long": "1H",
+          "short": "1H",
+          "elapsed": 7
         },
-        "timerStart": null,
-        "timerStatus": "PAUSADO"
+        "timerStart": "2026-11-29T19:02:30.435Z",
+        "timerStatus": "INICIADO"
       },
       "league": {
         "round": "Regular Season - 37"
@@ -18398,8 +18398,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
@@ -18423,12 +18423,12 @@
           "city": ""
         },
         "status": {
-          "long": "NS",
-          "short": "NS",
-          "elapsed": null
+          "long": "1H",
+          "short": "1H",
+          "elapsed": 8
         },
-        "timerStart": null,
-        "timerStatus": "PAUSADO"
+        "timerStart": "2026-11-29T19:01:03.243Z",
+        "timerStatus": "INICIADO"
       },
       "league": {
         "round": "Regular Season - 37"
@@ -18446,8 +18446,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "halftime": {
@@ -19137,14 +19137,14 @@
                 "name": "Flamengo",
                 "logo": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
               },
-              "points": 80,
+              "points": 81,
               "goalsDiff": 43,
-              "form": "WWWWD",
+              "form": "WWWDD",
               "description": "Copa Libertadores",
               "all": {
-                "played": 36,
+                "played": 37,
                 "win": 24,
-                "draw": 8,
+                "draw": 9,
                 "lose": 4,
                 "goals": {
                   "for": 74,
@@ -19287,6 +19287,28 @@
             {
               "rank": 8,
               "team": {
+                "id": 277,
+                "name": "Santos",
+                "logo": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+              },
+              "points": 51,
+              "goalsDiff": 0,
+              "form": "DLWLD",
+              "description": "Copa Sudamericana",
+              "all": {
+                "played": 37,
+                "win": 13,
+                "draw": 12,
+                "lose": 12,
+                "goals": {
+                  "for": 51,
+                  "against": 51
+                }
+              }
+            },
+            {
+              "rank": 9,
+              "team": {
                 "id": 280,
                 "name": "Bragantino",
                 "logo": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
@@ -19303,28 +19325,6 @@
                 "goals": {
                   "for": 46,
                   "against": 41
-                }
-              }
-            },
-            {
-              "rank": 9,
-              "team": {
-                "id": 277,
-                "name": "Santos",
-                "logo": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
-              },
-              "points": 50,
-              "goalsDiff": 0,
-              "form": "DDLWL",
-              "description": "Copa Sudamericana",
-              "all": {
-                "played": 36,
-                "win": 13,
-                "draw": 11,
-                "lose": 12,
-                "goals": {
-                  "for": 51,
-                  "against": 51
                 }
               }
             },
@@ -19379,14 +19379,14 @@
                 "name": "Coritiba",
                 "logo": "https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg"
               },
-              "points": 45,
+              "points": 46,
               "goalsDiff": -11,
-              "form": "LWLLW",
+              "form": "WLLWD",
               "description": "Copa Sudamericana",
               "all": {
-                "played": 36,
+                "played": 37,
                 "win": 12,
-                "draw": 9,
+                "draw": 10,
                 "lose": 15,
                 "goals": {
                   "for": 41,
@@ -19401,14 +19401,14 @@
                 "name": "Vitória",
                 "logo": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
               },
-              "points": 44,
+              "points": 45,
               "goalsDiff": -12,
-              "form": "DLLWW",
+              "form": "LLWWD",
               "description": "Copa Sudamericana",
               "all": {
-                "played": 36,
+                "played": 37,
                 "win": 12,
-                "draw": 8,
+                "draw": 9,
                 "lose": 16,
                 "goals": {
                   "for": 42,
@@ -20681,10 +20681,10 @@
   "budget": {
     "used": 0,
     "remaining": 100,
-    "mode": "prematch",
-    "liveIntervalMs": 120000
+    "mode": "live",
+    "liveIntervalMs": 20000
   },
-  "fetchedAt": "2026-11-29T11:01:05.529Z",
+  "fetchedAt": "2026-11-29T19:09:40.049Z",
   "source": "ge-globo",
   "meta": {
     "rodada": 37,
@@ -20729,7 +20729,7 @@
       37,
       38
     ],
-    "seasonSyncedAt": "2026-11-29T11:00:50.717Z",
+    "seasonSyncedAt": "2026-11-29T19:09:34.550Z",
     "fullSeasonSync": true,
     "edicao": "Campeonato Brasileiro 2026",
     "provider": "ge.globo.com",
@@ -20741,7 +20741,7 @@
     "tvPreserved": 0,
     "tvAvailable": 384,
     "tvSource": "Onde Assistir — https://ondeassistir.com.br/dados",
-    "tvUpdatedAt": "2026-11-29T06:13:41.000000Z",
+    "tvUpdatedAt": "2026-11-29T18:13:29.369765Z",
     "fixturesCount": 380
   }
 }

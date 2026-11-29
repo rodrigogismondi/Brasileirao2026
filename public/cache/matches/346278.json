@@ -7,12 +7,12 @@
       "city": ""
     },
     "status": {
-      "long": "NS",
-      "short": "NS",
-      "elapsed": null
+      "long": "1H",
+      "short": "1H",
+      "elapsed": 7
     },
-    "timerStart": null,
-    "timerStatus": "PAUSADO"
+    "timerStart": "2026-11-29T19:02:30.435Z",
+    "timerStatus": "INICIADO"
   },
   "league": {
     "round": "Regular Season - 37"
@@ -30,8 +30,8 @@
     }
   },
   "goals": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
   },
   "score": {
     "halftime": {
@@ -46,7 +46,90 @@
   "odds": null,
   "tv": [],
   "_geUrl": "https://ge.globo.com/pr/futebol/brasileirao-serie-a/jogo/29-11-2026/coritiba-flamengo.ghtml",
-  "events": [],
+  "events": [
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 262,
+        "name": "Flamengo"
+      },
+      "type": "Important",
+      "detail": "Flamengo recupera a bola já no começo da partida, Carrascal inicia o contra-ataque com belo drible no campo de defesa, Paquetá invade o campo de ataque e abre na direita para Royal, que cruza para Pedro na área. O centroavante acerta belo voleio para defesa de Pedro Morisco.",
+      "player": {
+        "name": "Pedro"
+      },
+      "assist": {
+        "name": "De voleio!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Bola rolando para Coritiba x Flamengo!",
+      "player": {
+        "name": "Bola rolando para Coritiba x Flamengo!"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 2,
+        "extra": null
+      },
+      "team": {
+        "id": 294,
+        "name": "Coritiba"
+      },
+      "type": "Important",
+      "detail": "Depois do susto inicial, Coritiba troca passes no campo de defesa e tenta tranquilizar o jogo.",
+      "player": {
+        "name": "Depois do susto inicial, Coritiba troca passes n"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 3,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com apenas três minutos de bola rolando, o Flamengo já mostrou a que veio. Carrascal puxou um contra-ataque rápido, Emerson Royal cruzou e Pedro bateu de voleio, parando em grande defesa do goleiro Pedro Morisco. Depois do susto, o Coritiba tenta acalmar o ritmo trocando passes na defesa, enquanto o clima esquenta com faltas no meio-campo. O placar segue zerado.",
+      "player": {
+        "name": "Flamengo assusta cedo mas Coritiba equilibra"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 3,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Falta de Pulgar em Sebastián Gómez no meio-campo.",
+      "player": {
+        "name": "Falta de Pulgar em Sebastián Gómez no meio-campo"
+      },
+      "assist": null
+    }
+  ],
   "lineups": [
     {
       "team": {
@@ -159,7 +242,116 @@
           }
         }
       ],
-      "substitutes": []
+      "substitutes": [
+        {
+          "player": {
+            "id": "pedrorangel",
+            "name": "Pedro Rangel",
+            "number": 22,
+            "pos": "Gol",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "lucas-Ttaverna",
+            "name": "Lucas Taverna",
+            "number": 86,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "maicon7",
+            "name": "Maicon",
+            "number": 3,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "felipejonatan",
+            "name": "Felipe Jonatan",
+            "number": 6,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "alejandro-ararat",
+            "name": "Ararat",
+            "number": 15,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "richardcoelho",
+            "name": "Richard",
+            "number": 25,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "vinipaulista",
+            "name": "Vini Paulista",
+            "number": 36,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "Vitor-Tissi",
+            "name": "Vitor Tissi",
+            "number": 50,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "gustavooliveira",
+            "name": "Gustavo",
+            "number": 39,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "lavega",
+            "name": "Lavega",
+            "number": 7,
+            "pos": "Ata",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "Paulo-Roberto",
+            "name": "Paulo Roberto",
+            "number": 18,
+            "pos": "Ata",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "rodrigorodrigues",
+            "name": "Rodrigo Rodrigues",
+            "number": 99,
+            "pos": "Ata",
+            "grid": null
+          }
+        }
+      ]
     },
     {
       "team": {
@@ -228,18 +420,18 @@
         },
         {
           "player": {
-            "id": "jorginho-verona",
-            "name": "Jorginho",
-            "number": 21,
+            "id": "lucaspaqueta",
+            "name": "Lucas Paquetá",
+            "number": 11,
             "pos": "Mei",
             "grid": null
           }
         },
         {
           "player": {
-            "id": "arrascaeta",
-            "name": "Arrascaeta",
-            "number": 10,
+            "id": "luizaraujo-mirassol",
+            "name": "Luiz Araújo",
+            "number": 7,
             "pos": "Mei",
             "grid": null
           }
@@ -264,6 +456,116 @@
         },
         {
           "player": {
+            "id": "joaqufreitas",
+            "name": "Joaquín Freitas",
+            "number": 30,
+            "pos": "Ata",
+            "grid": null
+          }
+        }
+      ],
+      "substitutes": [
+        {
+          "player": {
+            "id": "Dyogo-Alves",
+            "name": "Dyogo Alves",
+            "number": 49,
+            "pos": "Gol",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "guivarela",
+            "name": "Varela",
+            "number": 2,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "daniloluiz",
+            "name": "Danilo",
+            "number": 13,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "joao-victor-souza-cunha",
+            "name": "João Victor",
+            "number": 61,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "johnny-goes",
+            "name": "Johnny",
+            "number": 77,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "saulniguez",
+            "name": "Saúl",
+            "number": 8,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "delacruznic",
+            "name": "De la Cruz",
+            "number": 18,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "jorginho-verona",
+            "name": "Jorginho",
+            "number": 21,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "evertton",
+            "name": "Evertton Araújo",
+            "number": 52,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "arrascaeta",
+            "name": "Arrascaeta",
+            "number": 10,
+            "pos": "Mei",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "valenciaal",
+            "name": "Valencia",
+            "number": 14,
+            "pos": "Ata",
+            "grid": null
+          }
+        },
+        {
+          "player": {
             "id": "samuel-saobernardo",
             "name": "Samuel Lino",
             "number": 16,
@@ -271,10 +573,162 @@
             "grid": null
           }
         }
-      ],
-      "substitutes": []
+      ]
     }
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "team": {
+        "id": 294,
+        "name": "Coritiba"
+      },
+      "statistics": [
+        {
+          "type": "Ball Possession",
+          "value": "64%"
+        },
+        {
+          "type": "Total Passes",
+          "value": 47
+        },
+        {
+          "type": "Pass Accuracy",
+          "value": "85%"
+        },
+        {
+          "type": "Incomplete Passes",
+          "value": 7
+        },
+        {
+          "type": "Total Shots",
+          "value": 0
+        },
+        {
+          "type": "Shots on Goal",
+          "value": 0
+        },
+        {
+          "type": "Shots off Goal",
+          "value": 0
+        },
+        {
+          "type": "Blocked Shots",
+          "value": 0
+        },
+        {
+          "type": "Hit Woodwork",
+          "value": 0
+        },
+        {
+          "type": "Corner Kicks",
+          "value": 0
+        },
+        {
+          "type": "Offsides",
+          "value": 0
+        },
+        {
+          "type": "Penalties",
+          "value": 0
+        },
+        {
+          "type": "Goalkeeper Saves",
+          "value": 1
+        },
+        {
+          "type": "Tackles",
+          "value": 2
+        },
+        {
+          "type": "Fouls",
+          "value": 0
+        },
+        {
+          "type": "Yellow Cards",
+          "value": 0
+        },
+        {
+          "type": "Red Cards",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "team": {
+        "id": 262,
+        "name": "Flamengo"
+      },
+      "statistics": [
+        {
+          "type": "Ball Possession",
+          "value": "36%"
+        },
+        {
+          "type": "Total Passes",
+          "value": 21
+        },
+        {
+          "type": "Pass Accuracy",
+          "value": "90%"
+        },
+        {
+          "type": "Incomplete Passes",
+          "value": 2
+        },
+        {
+          "type": "Total Shots",
+          "value": 1
+        },
+        {
+          "type": "Shots on Goal",
+          "value": 1
+        },
+        {
+          "type": "Shots off Goal",
+          "value": 0
+        },
+        {
+          "type": "Blocked Shots",
+          "value": 0
+        },
+        {
+          "type": "Hit Woodwork",
+          "value": 0
+        },
+        {
+          "type": "Corner Kicks",
+          "value": 0
+        },
+        {
+          "type": "Offsides",
+          "value": 0
+        },
+        {
+          "type": "Penalties",
+          "value": 0
+        },
+        {
+          "type": "Goalkeeper Saves",
+          "value": 0
+        },
+        {
+          "type": "Tackles",
+          "value": 1
+        },
+        {
+          "type": "Fouls",
+          "value": 1
+        },
+        {
+          "type": "Yellow Cards",
+          "value": 0
+        },
+        {
+          "type": "Red Cards",
+          "value": 0
+        }
+      ]
+    }
+  ],
   "sportsFieldUrl": null
 }

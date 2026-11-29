@@ -20681,10 +20681,10 @@
   "budget": {
     "used": 0,
     "remaining": 100,
-    "mode": "idle",
-    "liveIntervalMs": 900000
+    "mode": "prematch",
+    "liveIntervalMs": 120000
   },
-  "fetchedAt": "2026-11-29T02:40:16.034Z",
+  "fetchedAt": "2026-11-29T11:01:05.529Z",
   "source": "ge-globo",
   "meta": {
     "rodada": 37,
@@ -20729,8 +20729,8 @@
       37,
       38
     ],
-    "seasonSyncedAt": "2026-11-28T21:41:39.654Z",
-    "fullSeasonSync": false,
+    "seasonSyncedAt": "2026-11-29T11:00:50.717Z",
+    "fullSeasonSync": true,
     "edicao": "Campeonato Brasileiro 2026",
     "provider": "ge.globo.com",
     "scorersCount": 50,
@@ -20741,7 +20741,7 @@
     "tvPreserved": 0,
     "tvAvailable": 384,
     "tvSource": "Onde Assistir — https://ondeassistir.com.br/dados",
-    "tvUpdatedAt": "2026-11-29T02:12:28.000000Z",
+    "tvUpdatedAt": "2026-11-29T06:13:41.000000Z",
     "fixturesCount": 380
   }
 }

@@ -18327,11 +18327,11 @@
           "city": ""
         },
         "status": {
-          "long": "NS",
-          "short": "NS",
-          "elapsed": null
+          "long": "FT",
+          "short": "FT",
+          "elapsed": 90
         },
-        "timerStart": null,
+        "timerStart": "2026-11-29T01:58:09.328Z",
         "timerStatus": "PAUSADO"
       },
       "league": {
@@ -18350,8 +18350,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -18359,8 +18359,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       },
       "odds": null,
@@ -19228,7 +19228,7 @@
               "points": 57,
               "goalsDiff": 9,
               "form": "DLLLW",
-              "description": "Copa Libertadores Qualifiers",
+              "description": "Copa Libertadores",
               "all": {
                 "played": 36,
                 "win": 16,
@@ -19247,18 +19247,18 @@
                 "name": "Bahia",
                 "logo": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
               },
-              "points": 54,
-              "goalsDiff": 4,
-              "form": "DWLDL",
+              "points": 57,
+              "goalsDiff": 5,
+              "form": "WLDLW",
               "description": "Copa Libertadores Qualifiers",
               "all": {
-                "played": 36,
-                "win": 14,
+                "played": 37,
+                "win": 15,
                 "draw": 12,
                 "lose": 10,
                 "goals": {
-                  "for": 50,
-                  "against": 46
+                  "for": 52,
+                  "against": 47
                 }
               }
             },
@@ -19272,7 +19272,7 @@
               "points": 52,
               "goalsDiff": 4,
               "form": "LLLDD",
-              "description": "Copa Sudamericana",
+              "description": "Copa Libertadores Qualifiers",
               "all": {
                 "played": 36,
                 "win": 14,
@@ -19404,7 +19404,7 @@
               "points": 44,
               "goalsDiff": -12,
               "form": "DLLWW",
-              "description": null,
+              "description": "Copa Sudamericana",
               "all": {
                 "played": 36,
                 "win": 12,
@@ -19424,17 +19424,17 @@
                 "logo": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
               },
               "points": 43,
-              "goalsDiff": -11,
-              "form": "LLWLD",
+              "goalsDiff": -12,
+              "form": "LWLDL",
               "description": null,
               "all": {
-                "played": 36,
+                "played": 37,
                 "win": 11,
                 "draw": 10,
-                "lose": 15,
+                "lose": 16,
                 "goals": {
-                  "for": 47,
-                  "against": 58
+                  "for": 48,
+                  "against": 60
                 }
               }
             },
@@ -20635,6 +20635,28 @@
     {
       "player": {
         "id": 49,
+        "name": "Alex Telles",
+        "photo": "https://s.sde.globo.com/media/person_role/2026/07/06/photo_140x140_kDhSfnZ.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "Botafogo",
+            "logo": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-65.png"
+          },
+          "goals": {
+            "total": 5,
+            "assists": null
+          },
+          "games": {
+            "appearences": 0
+          }
+        }
+      ]
+    },
+    {
+      "player": {
+        "id": 50,
         "name": "Alerrandro",
         "photo": "https://s.sde.globo.com/media/person_role/2026/03/31/photo_140x140_LGzDUyy.png"
       },
@@ -20653,38 +20675,16 @@
           }
         }
       ]
-    },
-    {
-      "player": {
-        "id": 50,
-        "name": "Bernard",
-        "photo": "https://s.sde.globo.com/media/person_role/2025/04/04/photo_140x140_iv1Lv6o.png"
-      },
-      "statistics": [
-        {
-          "team": {
-            "name": "Atlético-MG",
-            "logo": "https://s.sde.globo.com/media/organizations/2017/11/23/Atletico-Mineiro-escudo65px.png"
-          },
-          "goals": {
-            "total": 5,
-            "assists": null
-          },
-          "games": {
-            "appearences": 0
-          }
-        }
-      ]
     }
   ],
   "assists": [],
   "budget": {
     "used": 0,
     "remaining": 100,
-    "mode": "prematch",
-    "liveIntervalMs": 120000
+    "mode": "idle",
+    "liveIntervalMs": 900000
   },
-  "fetchedAt": "2026-11-28T21:41:59.602Z",
+  "fetchedAt": "2026-11-29T02:40:16.034Z",
   "source": "ge-globo",
   "meta": {
     "rodada": 37,
@@ -20730,7 +20730,7 @@
       38
     ],
     "seasonSyncedAt": "2026-11-28T21:41:39.654Z",
-    "fullSeasonSync": true,
+    "fullSeasonSync": false,
     "edicao": "Campeonato Brasileiro 2026",
     "provider": "ge.globo.com",
     "scorersCount": 50,
@@ -20741,7 +20741,7 @@
     "tvPreserved": 0,
     "tvAvailable": 384,
     "tvSource": "Onde Assistir — https://ondeassistir.com.br/dados",
-    "tvUpdatedAt": "2026-11-28T20:13:09.700091Z",
+    "tvUpdatedAt": "2026-11-29T02:12:28.000000Z",
     "fixturesCount": 380
   }
 }

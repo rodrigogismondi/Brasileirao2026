@@ -7,12 +7,12 @@
       "city": ""
     },
     "status": {
-      "long": "1H",
-      "short": "1H",
-      "elapsed": 8
+      "long": "FT",
+      "short": "FT",
+      "elapsed": 90
     },
-    "timerStart": "2026-11-29T19:01:03.243Z",
-    "timerStatus": "INICIADO"
+    "timerStart": "2026-11-29T21:05:27.710Z",
+    "timerStatus": "PAUSADO"
   },
   "league": {
     "round": "Regular Season - 37"
@@ -30,8 +30,8 @@
     }
   },
   "goals": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 3
   },
   "score": {
     "halftime": {
@@ -39,14 +39,82 @@
       "away": null
     },
     "fulltime": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 3
     }
   },
   "odds": null,
   "tv": [],
   "_geUrl": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/29-11-2026/vitoria-santos.ghtml",
   "events": [
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Zé Vitor"
+      },
+      "assist": {
+        "name": "Caíque"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Renato Kayzer"
+      },
+      "assist": {
+        "name": "Tarzia"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "O jogo começou morno no Barradão, com poucas chances criadas pelas duas equipes. Ainda assim, o Santos manteve o controle da partida e foi premiado ao abrir o placar aos 24 minutos, em cabeceio certeiro de Willian Arão. Depois do gol, o Vitória se soltou mais em busca de reação e conseguiu empatar já na reta final, aos 41 minutos, em chutaço de Baralhas de fora da área.",
+      "player": {
+        "name": "Como foi o primeiro tempo"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 0,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Vitória e Santos vão empatando por 1 a 1 no Barradão.",
+      "player": {
+        "name": "Fim de primeiro tempo"
+      },
+      "assist": null
+    },
     {
       "time": {
         "elapsed": 0,
@@ -142,6 +210,1446 @@
       "detail": "Com a mudança, Luan Peres volta à zaga e Escobar fica com a vaga na lateral esquerda do Santos.",
       "player": {
         "name": "Com a mudança, Luan Peres volta à zaga e Escobar"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 6,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "O clima esquentou logo cedo no Barradão! Com apenas um minuto de jogo, Renê e João Alencar se estranharam e causaram confusão. Pior para o zagueiro do Santos, que se machucou e foi substituído por Escobar aos quatro minutos. Já aos sete minutos, o Santos tentou pressionar no campo de ataque, mas a jogada de perigo foi interrompida por um toque de mão de Neymar. O placar segue 0 a 0.",
+      "player": {
+        "name": "Começo tenso e mudança forçada no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 6,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Santos ronda a área do Vitória, mas tem jogada de perigo interrompida depois da bola pegar na mão de Neymar.",
+      "player": {
+        "name": "Santos ronda a área do Vitória, mas tem jogada d"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 9,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "O duelo no Barradão começou pilhado. Logo no início, um desentendimento entre Renê e João Alencar inflamou os ânimos, resultando na substituição precoce do defensor do Santos por Escobar. Passados dez minutos de jogo, o time santista tenta tomar as rédeas com mais posse de bola e rondas na área adversária, mas ainda sem chances claras após um toque de mão de Neymar interromper o ataque.",
+      "player": {
+        "name": "Início tenso e substituição rápida no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 9,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Santos trabalha a bola e valoriza a posse neste início de jogo.",
+      "player": {
+        "name": "Santos trabalha a bola e valoriza a posse neste "
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 11,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Jogadores do Santos reclamam de bate-rebate dentro da área do Vitória e pedem pênalti em Bontempo. Arbitragem manda seguir.",
+      "player": {
+        "name": "Jogadores do Santos reclamam de bate-rebate dent"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 13,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "O confronto no Barradão começou tenso, com direito a confusão entre Renê e João Alencar, que acabou substituído por Escobar após se machucar. Com a bola rolando, o Santos assumiu o controle da posse de bola, reclamou de um pênalti em Bontempo e teve a melhor chance aos 13 minutos, quando Cebolinha finalizou mal de dentro da área e facilitou a defesa do goleiro Lucas Arcanjo.",
+      "player": {
+        "name": "Início quente e Santos perigoso no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 13,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Cebolinha recebe cruzamento dentro da área em boas condições, mas pega mal e facilita a vida de Lucas Arcanjo.",
+      "player": {
+        "name": "Everton"
+      },
+      "assist": {
+        "name": "Pegou mal"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 14,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "A partida começou quente no Barradão! Logo nos primeiros minutos, o Santos teve que mudar por conta da lesão de João Alencar, substituído por Escobar após uma confusão em campo. O time paulista valorizou a posse e assustou com Cebolinha, mas Lucas Arcanjo defendeu. A resposta do Vitória veio aos 14 minutos, quando Renê parou em uma grande defesa do goleiro Diógenes.",
+      "player": {
+        "name": "Início quente e chances lá e cá no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 14,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Renê é acionado em bola esticada por Lucas Arcanjo, ganha da defesa do Santos e chuta com perigo para grande defesa de Diógenes no canto direito.",
+      "player": {
+        "name": "Renê"
+      },
+      "assist": {
+        "name": "Quaaase!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 19,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "O jogo começou quente no Barradão, com confusão em campo e substituição precoce no Santos após lesão de João Alencar. O Santos tentou se impor, mas o Vitória respondeu à altura. Perto dos 20 minutos, a partida segue zerada, mas já teve bola lá e cá: Cebolinha desperdiçou grande chance e Renê quase abriu o placar para os donos da casa, parando em grande defesa de Diógenes.",
+      "player": {
+        "name": "Início tenso e boas chances no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 19,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Vitória trabalha mais a bola e tenta se aproximar do campo de ataque.",
+      "player": {
+        "name": "Vitória trabalha mais a bola e tenta se aproxima"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 21,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Arthur tenta achar alternativas pelo meio, mas é puxado por Baralhas. Falta para o Peixe.",
+      "player": {
+        "name": "Arthur tenta achar alternativas pelo meio, mas é"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 23,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Após 24 minutos de jogo, Vitória e Santos empatam por 0 a 0 em duelo elétrico no Barradão. O início foi tenso, com confusão e substituição precoce na zaga santista. O Peixe assustou em cabeçada de Gabigol, que parou em grande defesa de Lucas Arcanjo. O time baiano respondeu com Renê, exigindo intervenção difícil de Diógenes. Um confronto aberto e de tirar o fôlego até aqui.",
+      "player": {
+        "name": "Goleiros trabalham e seguram o zero no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 23,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Cebolinha cruza na medida e acha Gabigol na pequena área. Camisa 9, porém, tem cabeceio parado por grande defesa de Arcanjo.",
+      "player": {
+        "name": "Lucas Arcanjo"
+      },
+      "assist": {
+        "name": "Que defesaça!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 24,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 25 minutos jogados, o Santos vai vencendo o Vitória por 1 a 0 no Barradão. O duelo começou tenso, com confusão e a saída precoce de João Alencar por lesão. O Peixe tomou a iniciativa e, após Lucas Arcanjo fazer grande defesa em cabeçada de Gabigol, a rede balançou aos 24. Neymar cobrou escanteio na medida e Willian Arão cabeceou firme para colocar os visitantes em vantagem.",
+      "player": {
+        "name": "Arão coloca o Peixe na frente no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 24,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Goal",
+      "detail": "Normal Goal",
+      "player": {
+        "name": "Willian Arão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 29,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com quase 30 minutos de bola rolando, o Santos vai vencendo o Vitória por 1 a 0 no Barradão. O início foi tenso, com confusão e a lesão precoce de João Alencar. O Peixe tomou a iniciativa e, após Lucas Arcanjo salvar o Vitória em cabeceio de Gabigol, a rede balançou aos 24 minutos. Neymar cobrou escanteio na medida e Willian Arão testou firme para abrir o placar. O Vitória tenta reagir.",
+      "player": {
+        "name": "Santos dita o ritmo e abre o placar no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 29,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Vitória tenta reagir no jogo, mas as descidas ao ataque não oferecem perigo ao gol de Diógenes.",
+      "player": {
+        "name": "Vitória tenta reagir no jogo, mas as descidas ao"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 30,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Por enquanto, Santos vai vencendo a partida por 1 a 0 no Barradão.",
+      "player": {
+        "name": "Pausa para Hidratação"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 32,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "O Santos começou valorizando a posse e, após uma substituição precoce, passou a dominar. O Vitória assustou com Renê, mas Diógenes salvou. Depois, Lucas Arcanjo evitou gol de Gabigol. Aos 24 minutos, a pressão surtiu efeito: Neymar cobrou escanteio e Willian Arão cabeceou para fazer 1 a 0. Após a pausa para hidratação, aos 32 minutos, o Peixe administra a vantagem em Salvador.",
+      "player": {
+        "name": "Arão marca e Santos dita o ritmo no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 32,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Bola volta a rolar, e Escobar comete falta dura em Erick.",
+      "player": {
+        "name": "Bola volta a rolar, e Escobar comete falta dura "
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 33,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Escobar"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 34,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Jamerson tenta duas finalizações em sequência de fora da área, mas bola sobe demais e passa por cima da meta.",
+      "player": {
+        "name": "Jamerson tenta duas finalizações em sequência de"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 35,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Após 35 minutos de uma etapa inicial movimentada, o Santos vai vencendo o Vitória por 1 a 0 no Barradão. O gol saiu aos 24 minutos, quando Willian Arão aproveitou a cobrança de escanteio precisa de Neymar para cabecear para o fundo das redes. O time baiano tentou responder com investidas de Renê e Jamerson, mas esbarra na defesa santista em um duelo tenso e cheio de cartões.",
+      "player": {
+        "name": "Santos larga na frente com gol de Willian Arão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 35,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Gabriel Bontempo"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 40,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "O Peixe dita o ritmo no Barradão e vai vencendo por 1 a 0. Após um início tenso com substituição precoce, o Santos balançou as redes aos 24 minutos, quando Willian Arão cabeceou firme após escanteio de Neymar. O Vitória tentou responder com investidas de Renê e Jamerson, mas a equipe paulista se defende bem e administra a vantagem com 40 minutos jogados na etapa inicial.",
+      "player": {
+        "name": "Santos larga na frente no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 40,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Santos chega com perigo pela ponta esquerda, mas Jamerson aparece bem para bloquear cruzamento de Cebolinha.",
+      "player": {
+        "name": "Santos chega com perigo pela ponta esquerda, mas"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 41,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Santos e Vitória vão empatando por 1 a 1 no Barradão em um primeiro tempo bastante movimentado. O time visitante abriu o placar aos 24 minutos com Willian Arão, que cabeceou firme após escanteio de Neymar. O Vitória não se entregou e, aos 41 minutos, buscou a igualdade com um golaço de Baralhas, que acertou um chutaço de fora da área no ângulo. Duelo muito disputado até aqui.",
+      "player": {
+        "name": "Tudo igual no Barradão após gols e emoção"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 41,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Goal",
+      "detail": "Normal Goal",
+      "player": {
+        "name": "Baralhas"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 45,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Bola rolando para os 45 minutos finais no Barradão.",
+      "player": {
+        "name": "Recomeça o jogo"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 46,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Vitória assusta logo no reinício. Renê recebe cabeceio de Zé Vitor à frente da defesa do Santos e finaliza para defesa de Diógenes. Arbitragem, porém, sinaliza impedimento.",
+      "player": {
+        "name": "Renê"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 46,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 46 minutos de um primeiro tempo muito intenso, Vitória e Santos vão empatando por 1 a 1 no Barradão. O Santos abriu o placar aos 24, com Willian Arão cabeceando firme após escanteio de Neymar. O Vitória reagiu e buscou a igualdade aos 41, num golaço de Baralhas, que soltou uma bomba de fora da área. Jogo pegado, com direito a substituição precoce e cartões para os dois lados.",
+      "player": {
+        "name": "Empate movimentado e golaço agitam o Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 46,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Jamerson acampanha Neymar pela ponta esquerda e dá carrinho para bloquear cruzamento do camisa 10 do Santos, que fica caído no chão.",
+      "player": {
+        "name": "Jamerson acampanha Neymar pela ponta esquerda e "
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 47,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "No primeiro tempo, o Santos saiu na frente com um gol de cabeça de Willian Arão após escanteio cobrado por Neymar. O Vitória respondeu antes do intervalo, empatando a partida por 1 a 1 com um golaço de Baralhas, que acertou o ângulo de Diógenes. Agora, no início do segundo tempo, o duelo segue aberto, com o zagueiro Cacá salvando o time da casa em finalização perigosa de Gabriel.",
+      "player": {
+        "name": "Equilíbrio e gols bonitos agitam o Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 47,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Bontempo deixa Gabigol em situação limpa dentro da área, mas Cacá chega a tempo de travar chute perigoso do camisa 9. Escanteio.",
+      "player": {
+        "name": "Gabriel"
+      },
+      "assist": {
+        "name": "Que bloqueio"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 48,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Defesa do Vitória afasta o perigo e, na sequência do lance, Cebolinha arrisca de muito longe e manda por cima do gol.",
+      "player": {
+        "name": "Defesa do Vitória afasta o perigo e, na sequênci"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 48,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Primeiro tempo vai até os 51 minutos.",
+      "player": {
+        "name": "+ 6"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 49,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Matheuzinho recebe bom passe de Ramon na entrada da área, mas chuta fraco e facilita a vida de Diógenes.",
+      "player": {
+        "name": "Matheuzinho"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 50,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com apenas 5 minutos do segundo tempo, a igualdade por 1 a 1 reflete um duelo franco no Barradão. O Santos saiu na frente com uma cabeçada certeira de Willian Arão após escanteio cobrado por Neymar. Mas o Vitória buscou o empate ainda na etapa inicial, em um golaço espetacular de Baralhas, que mandou na gaveta. O reinício segue pegado, com chances lá e cá e muita disputa física.",
+      "player": {
+        "name": "Empate franco e golaço agitam o Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 50,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Zé Vitor"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 52,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Santos bate o Vitória por 3 a 2 no Barradão.",
+      "player": {
+        "name": "Fim de papo"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 52,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Tudo igual no Barradão! Aos 7 minutos do segundo tempo, Vitória e Santos empatam por 1 a 1 em um confronto de tirar o fôlego. O Santos abriu o placar na primeira etapa com Willian Arão, completando de cabeça o escanteio cobrado por Neymar. A resposta do Vitória veio antes do intervalo com uma pintura de Baralhas, que mandou no ângulo. O jogo segue aberto e corrido.",
+      "player": {
+        "name": "Placar igualado e muita emoção no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 52,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Ramon cruza na segunda trave, e Renato Kayzer sobe no segundo andar para cabecear por cima do gol de Diógenes.",
+      "player": {
+        "name": "Renato Kayzer"
+      },
+      "assist": {
+        "name": "por cima!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 54,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Depois de Jamerson cortar jogada individual de Cebolinha, a bola sobra com Gabigol na grande área, mas camisa 9 finaliza para fora.",
+      "player": {
+        "name": "Gabriel"
+      },
+      "assist": {
+        "name": "Boa chance"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 56,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 11 minutos da etapa final, Vitória e Santos empatam por 1 a 1 no Barradão. Willian Arão abriu o placar para os visitantes de cabeça, após escanteio de Neymar, mas Baralhas igualou para o time baiano com um golaço de fora da área antes do intervalo. No segundo tempo, Renê teve grande chance de virar para os mandantes, enquanto Gabriel assustou para o Peixe em duelo lá e cá.",
+      "player": {
+        "name": "Tudo igual no Barradão em duelo bem disputado"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 56,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Renê faz grande jogada individual, dribla zagueiro do Santos, mas chuta fraco, de cara com Diógenes, e facilita defesa do goleiro santista.",
+      "player": {
+        "name": "Renê"
+      },
+      "assist": {
+        "name": "Uhhh!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 59,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 14 minutos do segundo tempo, Vitória e Santos empatam por 1 a 1 em um duelo muito movimentado no Barradão. O Peixe abriu o placar com cabeceio de Willian Arão após escanteio de Neymar, mas Baralhas empatou para os donos da casa com golaço de fora da área. O confronto segue aberto, com boas chances criadas por Renê e Gabigol exigindo atenção das defesas.",
+      "player": {
+        "name": "Tudo igual e jogo aberto no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 59,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Jogo fica aberto no Barradão, com muitos espaços para os dois times atacarem.",
+      "player": {
+        "name": "Jogo fica aberto no Barradão, com muitos espaços"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 60,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Zé Vitor comete falta perigosa em Neymar, próximo à linha da grande área.",
+      "player": {
+        "name": "Zé Vitor comete falta perigosa em Neymar, próxim"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 62,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Após um primeiro tempo bem disputado, o Santos vai batendo o Vitória por 2 a 1 no Barradão. Aos 17 minutos da etapa final, o Santos retomou a liderança após cobrança de falta cirúrgica de Neymar. Antes disso, Willian Arão havia aberto o placar de cabeça para os visitantes, e Baralhas empatou para o time baiano com um golaço de fora da área. O confronto segue aberto e muito movimentado.",
+      "player": {
+        "name": "Neymar brilha e recoloca o Santos em vantagem"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 62,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Goal",
+      "detail": "Normal Goal",
+      "player": {
+        "name": "Neymar"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 64,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Renato Kayzer"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 66,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Aos 22 minutos da etapa final, o Santos bate o Vitória por 2 a 1 no Barradão. O Peixe abriu o placar na primeira etapa com cabeceio de Willian Arão após escanteio de Neymar. O time da casa buscou o empate ainda no primeiro tempo com um golaço de Baralhas de fora da área. Mas, na segunda etapa, o craque Neymar cobrou falta com categoria para recolocar a equipe paulista em vantagem.",
+      "player": {
+        "name": "Santos em vantagem em duelo tenso no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 66,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Jogadores de Santos e Vitória entram em discussão depois de falta, mas jogo é reiniciado no Barradão.",
+      "player": {
+        "name": "Jogadores de Santos e Vitória entram em discussã"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 67,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Jamerson levanta na área, e Arão desvia com perigo contra o próprio gol. Escanteio.",
+      "player": {
+        "name": "Jamerson levanta na área, e Arão desvia com peri"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 68,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Ramon levanta na área, mas defesa do Santos afasta.",
+      "player": {
+        "name": "Ramon levanta na área, mas defesa do Santos afas"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 69,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Marinho"
+      },
+      "assist": {
+        "name": "Matheuzinho"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 69,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Passados 24 minutos da etapa final, o Santos bate o Vitória por 2 a 1 em um duelo franco. No primeiro tempo, Willian Arão abriu o placar de cabeça para o Santos, mas Baralhas empatou com um golaço de fora da área. O jogo seguiu muito aberto após o intervalo, com chances para as duas equipes, até que Neymar brilhou aos 17 minutos cobrando falta para colocar os visitantes em vantagem.",
+      "player": {
+        "name": "Santos em vantagem no Barradao em jogo aberto"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 69,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Osvaldo"
+      },
+      "assist": {
+        "name": "Erick"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 70,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Osvaldo entra em campo no seu jogo de despedida diante da torcida rubro-negra.",
+      "player": {
+        "name": "Osvaldo entra em campo no seu jogo de despedida "
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 71,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 26 minutos da etapa final, o Santos vai vencendo o Vitória por 2 a 1 em um confronto de tirar o fôlego. Willian Arão abriu o placar de cabeça, mas Baralhas igualou para os mandantes com um lindo chute de fora da área. No segundo tempo, Neymar colocou os visitantes novamente em vantagem em cobrança de falta. O Vitória tenta responder e carimbou a trave com Renato Kayzer.",
+      "player": {
+        "name": "Santos lidera duelo agitado no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 71,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Ramon manda novo cruzamento na direção de Kayzer dentro da área, mas atacante cabeceia e vê bola carimbar, caprichosamente, o travessão e a trave em sequência.",
+      "player": {
+        "name": "Renato Kayzer"
+      },
+      "assist": {
+        "name": "Na trave e no travessão!"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 72,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Ao todo, 29.245 torcedores acompanham a partida entre Vitória e Santos no Barradão.",
+      "player": {
+        "name": "Público"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 73,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Important",
+      "detail": "Gabigol recebe passe em profundidade por trás da zaga e finaliza para fora. Arbitragem, no entanto, pega impedimento na jogada.",
+      "player": {
+        "name": "Gabriel"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 74,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Com 30 minutos do segundo tempo, o Santos vai vencendo o Vitória por 2 a 1 no Barradão. Willian Arão abriu o placar de cabeça, mas Baralhas empatou com um golaço de fora da área ainda na etapa inicial. No segundo tempo, Neymar colocou os visitantes na frente em cobrança de falta. O time baiano quase empatou com Renato Kayzer, que carimbou a trave e o travessão no mesmo lance.",
+      "player": {
+        "name": "Jogo quente e Santos em vantagem no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 74,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Atacante fica com a bola limpa na ponta direita, corta para o meio, mas chuta muito mal. Apenas tiro de meta, sem sustos para Diógenes.",
+      "player": {
+        "name": "Marinho"
+      },
+      "assist": {
+        "name": "ô, Marinho..."
+      }
+    },
+    {
+      "time": {
+        "elapsed": 76,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Vitória chega com perigo em descida de Renê pela direita, mas Arão corta cruzamento que ia em direção a Kayzer.",
+      "player": {
+        "name": "Vitória chega com perigo em descida de Renê pela"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 77,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Aos 32 minutos do segundo tempo, o Santos vai vencendo o Vitória por 2 a 1 em duelo franco. Willian Arão abriu o placar de cabeça para os paulistas, mas Baralhas igualou com um golaço antes do intervalo. Na etapa final, Neymar cobrou falta com categoria para colocar o Peixe na frente. O time da casa pressionou e quase empatou em cabeçada de Renato Kayzer que carimbou a trave.",
+      "player": {
+        "name": "Santos lidera duelo movimentado no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 77,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Mateus Silva"
+      },
+      "assist": {
+        "name": "Jamerson"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 79,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Igor Vinícius"
+      },
+      "assist": {
+        "name": "Gabriel"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 79,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Oliva"
+      },
+      "assist": {
+        "name": "Arthur Melo"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 80,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Passados 35 minutos do segundo tempo, o Santos lidera por 2 a 1 em um duelo de golaços no Barradão. Arão abriu o placar de cabeça, mas Baralhas empatou para o Vitória com uma pintura de fora da área. Na etapa final, Neymar cobrou falta com categoria para recolocar os paulistas na frente. Os donos da casa quase empataram em cabeçada de Kayzer que carimbou a trave e o travessão.",
+      "player": {
+        "name": "Neymar brilha e Santos lidera no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 80,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Philippe Coutinho"
+      },
+      "assist": {
+        "name": "Rodinei"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 81,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Depois de triangulação próximo à entrada da área, Coutinho é parado com falta por Cacá e arbitragem marca pênalti.",
+      "player": {
+        "name": "É pênalti!"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 82,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Aos 37 minutos da etapa final, o Santos vai batendo o Vitória por 3 a 1 em uma partida intensa. No primeiro tempo, Willian Arão abriu o placar de cabeça para o Peixe, mas Baralhas empatou com um golaço de fora da área. Na segunda etapa, a estrela de Neymar brilhou: o camisa dez marcou de falta e, pouco depois, ampliou em cobrança de pênalti sofrido por Philippe Coutinho.",
+      "player": {
+        "name": "Santos dita o ritmo e abre vantagem no Barradao"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 82,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Goal",
+      "detail": "Normal Goal",
+      "player": {
+        "name": "Neymar"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 83,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Ramon"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 85,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Aos 40 minutos do segundo tempo, o Santos vai batendo o Vitória por 3 a 1 em um duelo muito movimentado. No primeiro tempo, Willian Arão abriu o placar de cabeça, mas Baralhas empatou com um golaço. Na etapa final, a estrela de Neymar brilhou: o camisa dez marcou um belo gol de falta e ampliou cobrando pênalti sofrido por Coutinho, deixando o Peixe em situação confortável.",
+      "player": {
+        "name": "Santos brilha no Barradão com show de Neymar"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 85,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "Card",
+      "detail": "Yellow Card",
+      "player": {
+        "name": "Gustavo Henrique"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 86,
+        "extra": null
+      },
+      "team": {
+        "id": 277,
+        "name": "Santos"
+      },
+      "type": "subst",
+      "detail": "Substitution 1",
+      "player": {
+        "name": "Rollheiser"
+      },
+      "assist": {
+        "name": "Neymar"
+      }
+    },
+    {
+      "time": {
+        "elapsed": 90,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Aos 45 minutos da segunda etapa, o Santos vai garantindo o placar de 3 a 1 diante do Vitória. O Peixe abriu a contagem na primeira etapa com cabeceio de Willian Arão, mas sofreu o empate no golaço de Baralhas. Na etapa complementar, a estrela de Neymar brilhou: o camisa dez balançou a rede em cobrança de falta genial e ampliou em batida de pênalti segura para decretar a vantagem.",
+      "player": {
+        "name": "Neymar brilha e Santos abre vantagem no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 90,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Vitória tenta atacar o Santos com o último gás, mas não consegue furar o bloqueio do Peixe.",
+      "player": {
+        "name": "Vitória tenta atacar o Santos com o último gás, "
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 92,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Ramon e Igor Vinícius se empurram e discutem forte na linha lateral, mas Wilton Pereira Sampaio leva na advertência verbal.",
+      "player": {
+        "name": "Tempo fecha no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 93,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Nos acréscimos do segundo tempo, o Santos vai vencendo o Vitória por 3 a 2 no Barradão. Willian Arão abriu o placar para o Peixe, e Baralhas empatou com um golaço. Na etapa final, Neymar brilhou com dois gols, um de falta e outro de pênalti. O Vitória reagiu aos 48 minutos, quando Renê diminuiu após passe de Kayzer. Partida movimentada e cheia de alternativas na Bahia.",
+      "player": {
+        "name": "Jogo movimentado e Santos na frente no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 93,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Goal",
+      "detail": "Normal Goal",
+      "player": {
+        "name": "Renê"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 94,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Partida vai até os 51 minutos no Barradão.",
+      "player": {
+        "name": "+ 6"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 96,
+        "extra": null
+      },
+      "team": {
+        "id": 0,
+        "name": ""
+      },
+      "type": "Important",
+      "detail": "Passando dos 51 minutos do segundo tempo, o Santos vai batendo o Vitória por 3 a 2 em um duelo frenético. Willian Arão abriu a contagem para o Peixe, Baralhas empatou com um golaço, mas Neymar brilhou na etapa final com dois gols, um de falta e outro de pênalti. Renê descontou para os donos da casa nos acréscimos, inflamando o Barradão no apagar das luzes deste grande confronto.",
+      "player": {
+        "name": "Cinco gols ditam o ritmo de jogaço no Barradão"
+      },
+      "assist": null
+    },
+    {
+      "time": {
+        "elapsed": 96,
+        "extra": null
+      },
+      "team": {
+        "id": 287,
+        "name": "Vitória"
+      },
+      "type": "Important",
+      "detail": "Vitória manda todo mundo para frente e aposta nos lançamentos.",
+      "player": {
+        "name": "Vitória manda todo mundo para frente e aposta no"
       },
       "assist": null
     }
@@ -601,47 +2109,47 @@
       "statistics": [
         {
           "type": "Ball Possession",
-          "value": "50%"
+          "value": "44%"
         },
         {
           "type": "Total Passes",
-          "value": 15
+          "value": 377
         },
         {
           "type": "Pass Accuracy",
-          "value": "73%"
+          "value": "81%"
         },
         {
           "type": "Incomplete Passes",
-          "value": 4
+          "value": 73
         },
         {
           "type": "Total Shots",
-          "value": 0
+          "value": 17
         },
         {
           "type": "Shots on Goal",
-          "value": 0
+          "value": 6
         },
         {
           "type": "Shots off Goal",
-          "value": 0
+          "value": 6
         },
         {
           "type": "Blocked Shots",
-          "value": 0
+          "value": 4
         },
         {
           "type": "Hit Woodwork",
-          "value": 0
+          "value": 1
         },
         {
           "type": "Corner Kicks",
-          "value": 0
+          "value": 5
         },
         {
           "type": "Offsides",
-          "value": 0
+          "value": 2
         },
         {
           "type": "Penalties",
@@ -649,19 +2157,19 @@
         },
         {
           "type": "Goalkeeper Saves",
-          "value": 0
+          "value": 4
         },
         {
           "type": "Tackles",
-          "value": 1
+          "value": 15
         },
         {
           "type": "Fouls",
-          "value": 0
+          "value": 16
         },
         {
           "type": "Yellow Cards",
-          "value": 0
+          "value": 3
         },
         {
           "type": "Red Cards",
@@ -677,35 +2185,35 @@
       "statistics": [
         {
           "type": "Ball Possession",
-          "value": "50%"
+          "value": "56%"
         },
         {
           "type": "Total Passes",
-          "value": 28
+          "value": 494
         },
         {
           "type": "Pass Accuracy",
-          "value": "89%"
+          "value": "87%"
         },
         {
           "type": "Incomplete Passes",
-          "value": 3
+          "value": 65
         },
         {
           "type": "Total Shots",
-          "value": 0
+          "value": 11
         },
         {
           "type": "Shots on Goal",
-          "value": 0
+          "value": 4
         },
         {
           "type": "Shots off Goal",
-          "value": 0
+          "value": 3
         },
         {
           "type": "Blocked Shots",
-          "value": 0
+          "value": 4
         },
         {
           "type": "Hit Woodwork",
@@ -713,31 +2221,31 @@
         },
         {
           "type": "Corner Kicks",
-          "value": 0
+          "value": 6
         },
         {
           "type": "Offsides",
-          "value": 0
-        },
-        {
-          "type": "Penalties",
-          "value": 0
-        },
-        {
-          "type": "Goalkeeper Saves",
-          "value": 0
-        },
-        {
-          "type": "Tackles",
           "value": 1
         },
         {
+          "type": "Penalties",
+          "value": 1
+        },
+        {
+          "type": "Goalkeeper Saves",
+          "value": 7
+        },
+        {
+          "type": "Tackles",
+          "value": 16
+        },
+        {
           "type": "Fouls",
-          "value": 0
+          "value": 17
         },
         {
           "type": "Yellow Cards",
-          "value": 0
+          "value": 3
         },
         {
           "type": "Red Cards",

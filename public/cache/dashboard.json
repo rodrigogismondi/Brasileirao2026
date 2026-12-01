@@ -18742,7 +18742,9 @@
           "long": "NS",
           "short": "NS",
           "elapsed": null
-        }
+        },
+        "timerStart": null,
+        "timerStatus": "PAUSADO"
       },
       "league": {
         "round": "Regular Season - 38"
@@ -18932,7 +18934,9 @@
           "long": "NS",
           "short": "NS",
           "elapsed": null
-        }
+        },
+        "timerStart": null,
+        "timerStatus": "PAUSADO"
       },
       "league": {
         "round": "Regular Season - 38"
@@ -20680,7 +20684,7 @@
     "mode": "idle",
     "liveIntervalMs": 900000
   },
-  "fetchedAt": "2026-11-30T23:23:53.888Z",
+  "fetchedAt": "2026-12-01T12:00:15.306Z",
   "source": "ge-globo",
   "meta": {
     "rodada": 38,
@@ -20725,7 +20729,7 @@
       37,
       38
     ],
-    "seasonSyncedAt": "2026-11-30T23:23:41.992Z",
+    "seasonSyncedAt": "2026-12-01T12:00:01.717Z",
     "fullSeasonSync": true,
     "edicao": "Campeonato Brasileiro 2026",
     "provider": "ge.globo.com",
@@ -20737,7 +20741,7 @@
     "tvPreserved": 0,
     "tvAvailable": 384,
     "tvSource": "Onde Assistir — https://ondeassistir.com.br/dados",
-    "tvUpdatedAt": "2026-11-30T22:14:09.000000Z",
+    "tvUpdatedAt": "2026-12-01T10:14:56.269790Z",
     "fixturesCount": 380
   }
 }

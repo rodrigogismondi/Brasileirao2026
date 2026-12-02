@@ -44,7 +44,9 @@
     }
   },
   "odds": null,
-  "tv": [],
+  "tv": [
+    "Premiere"
+  ],
   "_geUrl": "https://ge.globo.com/pa/futebol/brasileirao-serie-a/jogo/02-12-2026/remo-corinthians.ghtml",
   "events": [],
   "lineups": [
@@ -54,7 +56,7 @@
         "name": "Remo",
         "logo": "https://s.sde.globo.com/media/organizations/2021/02/25/Remo-PA.svg"
       },
-      "formation": "3-4-3",
+      "formation": "4-3-3",
       "coach": {
         "name": "Thiago Carpini"
       },
@@ -70,18 +72,18 @@
         },
         {
           "player": {
-            "id": "marllon",
-            "name": "Marllon",
-            "number": 13,
+            "id": "marcelinhors",
+            "name": "Marcelinho",
+            "number": null,
             "pos": "Def",
             "grid": null
           }
         },
         {
           "player": {
-            "id": "josewelison",
-            "name": "José Welison",
-            "number": 28,
+            "id": "marllon",
+            "name": "Marllon",
+            "number": 13,
             "pos": "Def",
             "grid": null
           }
@@ -97,10 +99,19 @@
         },
         {
           "player": {
-            "id": "yagopikachu",
-            "name": "Yago Pikachu",
-            "number": 22,
+            "id": "marlon-matheus",
+            "name": "Marlon",
+            "number": null,
             "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
+            "id": "josewelison",
+            "name": "José Welison",
+            "number": 28,
+            "pos": "Mei",
             "grid": null
           }
         },
@@ -115,19 +126,10 @@
         },
         {
           "player": {
-            "id": "patrick01",
-            "name": "Patrick",
-            "number": 8,
+            "id": "zericardoaraujo",
+            "name": "Zé Ricardo",
+            "number": null,
             "pos": "Mei",
-            "grid": null
-          }
-        },
-        {
-          "player": {
-            "id": "antoniogaleano",
-            "name": "Galeano",
-            "number": 21,
-            "pos": "Def",
             "grid": null
           }
         },
@@ -210,9 +212,9 @@
         },
         {
           "player": {
-            "id": "angileri",
-            "name": "Angileri",
-            "number": 26,
+            "id": "hugofarias",
+            "name": "Hugo",
+            "number": null,
             "pos": "Def",
             "grid": null
           }

@@ -44,7 +44,9 @@
     }
   },
   "odds": null,
-  "tv": [],
+  "tv": [
+    "Premiere"
+  ],
   "_geUrl": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/02-12-2026/flamengo-chapecoense.ghtml",
   "events": [],
   "lineups": [
@@ -88,8 +90,8 @@
         },
         {
           "player": {
-            "id": "vitao1",
-            "name": "Vitão",
+            "id": "leopereira",
+            "name": "Léo Pereira",
             "number": null,
             "pos": "Def",
             "grid": null
@@ -183,6 +185,15 @@
         },
         {
           "player": {
+            "id": "brunotubarao",
+            "name": "Bruno Tubarão",
+            "number": null,
+            "pos": "Def",
+            "grid": null
+          }
+        },
+        {
+          "player": {
             "id": "victorcaetano",
             "name": "Victor Caetano",
             "number": 25,
@@ -228,18 +239,18 @@
         },
         {
           "player": {
-            "id": "maxdasilva",
-            "name": "Max",
-            "number": 22,
+            "id": "yagofelipe",
+            "name": "Yago Felipe",
+            "number": null,
             "pos": "Mei",
             "grid": null
           }
         },
         {
           "player": {
-            "id": "miguel-carvalho",
-            "name": "Miguel Carvalho",
-            "number": 80,
+            "id": "maxdasilva",
+            "name": "Max",
+            "number": 22,
             "pos": "Mei",
             "grid": null
           }
@@ -250,15 +261,6 @@
             "name": "Fernando",
             "number": 12,
             "pos": "Def",
-            "grid": null
-          }
-        },
-        {
-          "player": {
-            "id": "giovanni-augusto",
-            "name": "Giovanni Augusto",
-            "number": 10,
-            "pos": "Ata",
             "grid": null
           }
         },

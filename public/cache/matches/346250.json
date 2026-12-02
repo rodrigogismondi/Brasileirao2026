@@ -44,7 +44,10 @@
     }
   },
   "odds": null,
-  "tv": [],
+  "tv": [
+    "SporTV",
+    "Premiere"
+  ],
   "_geUrl": "https://ge.globo.com/mg/futebol/brasileirao-serie-a/jogo/02-12-2026/cruzeiro-internacional.ghtml",
   "events": [],
   "lineups": [
@@ -70,8 +73,8 @@
         },
         {
           "player": {
-            "id": "williamasevedo",
-            "name": "William",
+            "id": "fagner",
+            "name": "Fagner",
             "number": null,
             "pos": "Def",
             "grid": null
@@ -106,18 +109,18 @@
         },
         {
           "player": {
-            "id": "lucasromero",
-            "name": "Lucas Romero",
-            "number": null,
+            "id": "ze-lucas",
+            "name": "Zé Lucas",
+            "number": 5,
             "pos": "Mei",
             "grid": null
           }
         },
         {
           "player": {
-            "id": "ze-lucas",
-            "name": "Zé Lucas",
-            "number": 5,
+            "id": "matheushenrique1297",
+            "name": "Matheus Henrique",
+            "number": null,
             "pos": "Mei",
             "grid": null
           }
@@ -167,7 +170,7 @@
         "name": "Internacional",
         "logo": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
       },
-      "formation": "4-5-1",
+      "formation": "3-6-1",
       "coach": {
         "name": "Eduardo Baptista"
       },
@@ -183,9 +186,9 @@
         },
         {
           "player": {
-            "id": "braianaguirre",
-            "name": "Aguirre",
-            "number": 35,
+            "id": "ronaldo123",
+            "name": "Ronaldo",
+            "number": 16,
             "pos": "Def",
             "grid": null
           }
@@ -210,9 +213,9 @@
         },
         {
           "player": {
-            "id": "matheusbahia",
-            "name": "Matheus Bahia",
-            "number": 6,
+            "id": "braianaguirre",
+            "name": "Aguirre",
+            "number": 35,
             "pos": "Def",
             "grid": null
           }
@@ -228,8 +231,8 @@
         },
         {
           "player": {
-            "id": "brunohenrique",
-            "name": "Bruno Henrique",
+            "id": "thiagomaia",
+            "name": "Thiago Maia",
             "number": null,
             "pos": "Mei",
             "grid": null
@@ -237,10 +240,10 @@
         },
         {
           "player": {
-            "id": "ronaldo123",
-            "name": "Ronaldo",
-            "number": 16,
-            "pos": "Mei",
+            "id": "matheusbahia",
+            "name": "Matheus Bahia",
+            "number": 6,
+            "pos": "Def",
             "grid": null
           }
         },

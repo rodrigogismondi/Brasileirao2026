@@ -18680,7 +18680,9 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -18776,7 +18778,10 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Globo",
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -18824,7 +18829,9 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -18872,7 +18879,9 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -18920,7 +18929,10 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "SporTV",
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -18968,7 +18980,9 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -19021,7 +19035,9 @@
         "away": 3.25,
         "source": "betexplorer"
       },
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -19074,7 +19090,9 @@
         "away": 4.68,
         "source": "betexplorer"
       },
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     },
     {
       "fixture": {
@@ -19122,7 +19140,9 @@
         }
       },
       "odds": null,
-      "tv": []
+      "tv": [
+        "Premiere"
+      ]
     }
   ],
   "standings": [
@@ -20681,10 +20701,10 @@
   "budget": {
     "used": 0,
     "remaining": 100,
-    "mode": "idle",
-    "liveIntervalMs": 900000
+    "mode": "prematch",
+    "liveIntervalMs": 120000
   },
-  "fetchedAt": "2026-12-01T12:00:15.306Z",
+  "fetchedAt": "2026-12-02T10:43:38.546Z",
   "source": "ge-globo",
   "meta": {
     "rodada": 38,
@@ -20729,7 +20749,7 @@
       37,
       38
     ],
-    "seasonSyncedAt": "2026-12-01T12:00:01.717Z",
+    "seasonSyncedAt": "2026-12-02T10:43:22.680Z",
     "fullSeasonSync": true,
     "edicao": "Campeonato Brasileiro 2026",
     "provider": "ge.globo.com",
@@ -20737,11 +20757,11 @@
     "oddsMatched": 0,
     "oddsPreserved": 318,
     "oddsAvailable": 0,
-    "tvMatched": 13,
+    "tvMatched": 22,
     "tvPreserved": 0,
     "tvAvailable": 384,
     "tvSource": "Onde Assistir — https://ondeassistir.com.br/dados",
-    "tvUpdatedAt": "2026-12-01T10:14:56.269790Z",
+    "tvUpdatedAt": "2026-12-02T10:16:31.000000Z",
     "fixturesCount": 380
   }
 }
